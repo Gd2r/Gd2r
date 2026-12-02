@@ -8,9 +8,9 @@ I focus on **applied AI**: semantic retrieval and RAG, LLM agents, and measuring
 
 ### [AI Research Assistant – Semantic Search for Computer Vision Papers](https://github.com/Gd2r/AI-Research-Assistant)
 Retrieval system for computer vision papers: PDF extraction, chunking, Sentence Transformer embeddings and FAISS search, served in a Streamlit app.
-- Built a {{N_PAIRS}}-pair QA benchmark from 40 open-access arXiv papers, with a held-out test set searched against the full {{N_CORPUS}}-chunk corpus
-- {{AI_RA_RESULT_LINE}}
-- {{AI_RA_ARABIC_LINE}}
+- Built a 600-pair QA benchmark from 40 open-access arXiv papers, with a held-out test set searched against the full 1,468-chunk corpus
+- Fine-tuning raised MRR from 0.604 to 0.669 and Recall@5 from 0.767 to 0.858 on the held-out test set (paired bootstrap 95% CI excludes zero)
+- Arabic evaluation (400 pairs from Arabic Wikipedia): fine-tuning a multilingual MiniLM raised MRR from 0.361 to 0.456 (the English-only model scores 0.008)
 - Pytest suite and GitHub Actions CI
 
 ### [TUMB – AI-Enabled University Marketplace](https://github.com/Gd2r/TUMB-Marketplace)
