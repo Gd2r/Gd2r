@@ -8,7 +8,7 @@ I focus on **applied AI**: semantic retrieval and RAG, LLM agents, and measuring
 
 ### [AI Research Assistant – Semantic Search for Computer Vision Papers](https://github.com/Gd2r/AI-Research-Assistant)
 Retrieval system for computer vision papers: PDF extraction, chunking, Sentence Transformer embeddings and FAISS search, served in a Streamlit app.
-- Built a 600-pair QA benchmark from 40 open-access arXiv papers, with a held-out test set searched against the full 1,554-chunk corpus
+- Built a {{N_PAIRS}}-pair QA benchmark from 40 open-access arXiv papers, with a held-out test set searched against the full {{N_CORPUS}}-chunk corpus
 - {{AI_RA_RESULT_LINE}}
 - {{AI_RA_ARABIC_LINE}}
 - Pytest suite and GitHub Actions CI
