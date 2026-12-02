@@ -20,11 +20,11 @@ Graduation project (team of 3): a conversational marketplace for Taibah Universi
 
 ## Tech Stack
 
-**Languages:** Python · TypeScript · JavaScript · SQL
-**AI / ML:** PyTorch · Sentence Transformers · FAISS · LangGraph
-**Backend & data:** FastAPI · PostgreSQL · Redis · SQLAlchemy
-**Mobile:** React Native · Expo
-**Tooling:** Git · GitHub Actions · Pytest · Streamlit
+- **Languages:** Python · TypeScript · JavaScript · SQL
+- **AI / ML:** PyTorch · Sentence Transformers · FAISS · LangGraph
+- **Backend & data:** FastAPI · PostgreSQL · Redis · SQLAlchemy
+- **Mobile:** React Native · Expo
+- **Tooling:** Git · GitHub Actions · Pytest · Streamlit
 
 ## Contact
 
