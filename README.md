@@ -1,8 +1,12 @@
 # Hi, I'm Hisham Alahmadi
 
-**Software Engineer at IoT Squared**, building the building-security and device software used across stc.
+**Software Engineer at [NTC Digital](https://ntcdigital.sa)** on the **IoT Squared (iot2)** project, building the building-security and IoT device software used across stc sites in Riyadh.
 
-I focus on **applied AI**: semantic retrieval and RAG, LLM agents, and measuring whether a model actually got better. B.Sc. in Computer Science from Taibah University.
+I work between engineering and operations: I build and integrate platform components, and I keep the ticket, SLA and work-permit workflow behind the rollout running, with Python automating the repetitive parts.
+
+On the side I focus on **applied AI**: semantic retrieval and RAG, LLM agents, and measuring whether a model actually got better. B.Sc. in Computer Science from Taibah University (2026, GPA 4.13/5).
+
+🌐 [hishamalahmadi.com](https://hishamalahmadi.com) · 📍 Riyadh, Saudi Arabia
 
 ## Featured Projects
 
@@ -21,12 +25,14 @@ Graduation project (team of 3): a conversational marketplace for Taibah Universi
 ## Tech Stack
 
 - **Languages:** Python · TypeScript · JavaScript · SQL
-- **AI / ML:** PyTorch · Sentence Transformers · FAISS · LangGraph
+- **AI / ML:** PyTorch · Sentence Transformers · FAISS · LangGraph · MCP
 - **Backend & data:** FastAPI · PostgreSQL · Redis · SQLAlchemy
 - **Mobile:** React Native · Expo
+- **IoT & operations:** building-security and IoT device platforms · ticketing & SLA tracking · Excel dashboards
 - **Tooling:** Git · GitHub Actions · Pytest · Streamlit
 
 ## Contact
 
+[![Website](https://img.shields.io/badge/Website-hishamalahmadi.com-1240E0?logo=googlechrome&logoColor=white)](https://hishamalahmadi.com)
 [![Email](https://img.shields.io/badge/Email-Me%40HishamAlahmadi.com-D14836?logo=gmail&logoColor=white)](mailto:Me@HishamAlahmadi.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hishamalahmadi-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hishamalahmadi/)
