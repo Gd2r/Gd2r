@@ -2,8 +2,6 @@
 
 **Software Engineer at [NTC Digital](https://ntcdigital.sa)** on the **IoT Squared (iot2)** project, building the building-security and IoT device software used across stc sites in Riyadh.
 
-I work between engineering and operations: I build and integrate platform components, and I keep the ticket, SLA and work-permit workflow behind the rollout running, with Python automating the repetitive parts.
-
 On the side I focus on **applied AI**: semantic retrieval and RAG, LLM agents, and measuring whether a model actually got better. B.Sc. in Computer Science from Taibah University (2026, GPA 4.13/5).
 
 🌐 [hishamalahmadi.com](https://hishamalahmadi.com) · 📍 Riyadh, Saudi Arabia
@@ -28,7 +26,7 @@ Graduation project (team of 3): a conversational marketplace for Taibah Universi
 - **AI / ML:** PyTorch · Sentence Transformers · FAISS · LangGraph · MCP
 - **Backend & data:** FastAPI · PostgreSQL · Redis · SQLAlchemy
 - **Mobile:** React Native · Expo
-- **IoT & operations:** building-security and IoT device platforms · ticketing & SLA tracking · Excel dashboards
+- **IoT:** building-security and IoT device platforms
 - **Tooling:** Git · GitHub Actions · Pytest · Streamlit
 
 ## Contact
