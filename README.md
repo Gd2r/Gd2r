@@ -3,7 +3,6 @@
 **Software Engineer at [NTC Digital](https://ntcdigital.sa)** on the **IoT Squared (iot2)** project, building the building-security and IoT device software used across stc sites in Riyadh.
 
 - Reduced field dispatches by 50%+ (25% → 12%) by resolving CCTV, access-control and kiosk issues remotely instead of sending technicians on site
-- Ran first response on 390+ security-system incidents in a single month: 4-minute median response, 97% SLA
 
 On the side I focus on **applied AI**: semantic retrieval and RAG, LLM agents, and measuring whether a model actually got better. B.Sc. in Computer Science from Taibah University (2026, GPA 4.13/5).
 
